@@ -1,18 +1,12 @@
 import React from 'react';
 
-function HelloWorld() {
+const HelloWorld = () => {
   return (
-    <div style={{
-      fontSize: '1em',
-      color: '#333',
-      padding: '12px',
-      textAlign: 'center',
-      backgroundColor: '#f0f0f0',
-      borderRadius: '4px'
-    }}>
-      Hello, World!
+    <div className="hello-world-badge">
+      <span>✨ Hello, World! ✨</span>
+      <span className="hello-world-subtitle">React JSX Component Loaded Successfully</span>
     </div>
   );
-}
+};
 
 export default HelloWorld;

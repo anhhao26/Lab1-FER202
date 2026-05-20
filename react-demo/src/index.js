@@ -1,13 +1,13 @@
-console.log("Đây là index.js");
-
 import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./components/App.js";
 import Person from "./components/Person.js";
 
-// Test Person ES6 class
-const person = new Person("John", 25);
-person.sayHello(); // Output: Hello, my name is John and I am 25 years old.
+console.log("=== ES6 & JSX Studio Initialized ===");
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+const testPerson = new Person("Alice", 22);
+testPerson.sayHello(); 
+
+const rootElement = document.getElementById("root");
+const root = ReactDOM.createRoot(rootElement);
 root.render(<App />);
